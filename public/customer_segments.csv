@@ -1,0 +1,11 @@
+customer_id,recency_days,order_count,monetary,value_segment,churn_risk
+1,5,10,5000,High,Low
+2,20,5,2000,Medium,Medium
+3,40,3,800,Low,High
+4,2,20,12000,High,Low
+5,15,7,3000,Medium,Medium
+6,60,2,400,Low,High
+7,12,9,4500,Medium,Low
+8,3,15,9000,High,Low
+9,25,4,1500,Low,High
+10,7,8,3500,Medium,Medium
